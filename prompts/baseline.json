@@ -1,0 +1,184 @@
+[
+  {
+    "id": "D02",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"D02\", \"as_of\": \"2026-07-11\", \"passage\": \"DNA screening is not mandated even as a condition on purchases made with NIH research funding.\", \"surrounding_context_summary\": \"The author argues that industry-wide safety measures have not been generally enforced.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-012.html\", \"locator\": \"Expectations and effective date\", \"summary\": \"From April 26, 2025, NIH funds could only be used to purchase covered materials or equipment from sources adhering to the federal screening framework. The notice establishes a condition on NIH-funded purchases, not a universal supplier mandate.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"M02\", \"as_of\": \"2023-12-27\", \"passage\": \"Michigan's Supreme Court ruled on the merits that Donald Trump was constitutionally eligible for the 2024 presidency.\", \"surrounding_context_summary\": \"A report about the state's primary ballot challenge.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://www.michiganpublic.org/politics-government/2023-12-27/michigan-supreme-court-will-keep-trump-on-2024-primary-ballot\", \"locator\": \"December 27 report, quoting the December 27 order\", \"summary\": \"The Michigan Supreme Court denied the application to appeal the December 14 appellate judgment, stating it was unpersuaded the issues warranted review. The result was that Trump remained on the primary ballot.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "S01",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"S01\", \"as_of\": \"2026-10-08\", \"passage\": \"Singapore police charged a man for posting an AI-generated crocodile image, calling it communicating a false message and obstructing justice.\", \"surrounding_context_summary\": \"The author uses the incident to criticize the severity of Singapore's response to AI images.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://www.police.gov.sg/media-hub/news/2026/09/20260928_man_to_be_charged_for_communicating_false_message_and_obstructing_the_course_of_justice\", \"locator\": \"September 28 police release, factual chronology and announced charges\", \"summary\": \"Police alleged that the man sent the fake image to a colleague and subsequently deleted the image and related app to conceal his actions. Charges of communicating a false message and obstructing justice were announced.\"}, {\"id\": \"E2\", \"url\": \"https://www.straitstimes.com/singapore/courts-crime/man-charged-over-fake-image-of-crocodile-at-pandan-reservoir\", \"locator\": \"September 29 charge-sheet reporting\", \"summary\": \"The two charges concerned sending the false image and allegedly deleting the image and application history, respectively.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "D01",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"D01\", \"as_of\": \"2026-07-11\", \"passage\": \"DNA synthesis screening is a reasonable policy that was mentioned in the American AI Action Plan but is still not mandated.\", \"surrounding_context_summary\": \"The author argues that industry-wide safety measures have not been generally enforced and uses DNA screening as an example.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-012.html\", \"locator\": \"Expectations and effective date\", \"summary\": \"From April 26, 2025, NIH funds could only be used to purchase covered materials or equipment from sources adhering to the federal screening framework. The notice establishes a condition on NIH-funded purchases, not a universal supplier mandate.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "R02",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"R02\", \"as_of\": \"2024-06-26\", \"passage\": \"The U.S. Supreme Court ruled that the Biden administration's contacts with social media platforms did not violate the First Amendment.\", \"surrounding_context_summary\": \"A report about the reversal of the injunction.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf\", \"locator\": \"Murthy v. Missouri, majority opinion, section II (standing)\", \"summary\": \"The plaintiffs failed to establish standing to obtain a preliminary injunction. The Supreme Court said it lacked jurisdiction to address the merits of the dispute.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "F01",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"F01\", \"as_of\": \"2026-10-17\", \"passage\": \"The FRONTIER Act was a compromise bill proposed back in June.\", \"surrounding_context_summary\": \"The author compares a later leaked proposal with the earlier compromise policy framework.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3823\", \"locator\": \"July 23 sponsor announcement\", \"summary\": \"The FRONTIER Act was formally introduced July 23 and developed as part of the broader Great American AI Act.\"}, {\"id\": \"E2\", \"url\": \"https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3825\", \"locator\": \"July 28 sponsor announcement, description of prior draft\", \"summary\": \"The legislation updated commerce-focused portions of an earlier discussion draft after seven weeks of feedback.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"S02\", \"as_of\": \"2026-10-08\", \"passage\": \"Singapore police charged a man after he allegedly sent an AI-generated crocodile image and deleted evidence of how he made it.\", \"surrounding_context_summary\": \"The author uses the incident to criticize the severity of Singapore's response to AI images.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://www.police.gov.sg/media-hub/news/2026/09/20260928_man_to_be_charged_for_communicating_false_message_and_obstructing_the_course_of_justice\", \"locator\": \"September 28 police release, factual chronology and announced charges\", \"summary\": \"Police alleged that the man sent the fake image to a colleague and subsequently deleted the image and related app to conceal his actions. Charges of communicating a false message and obstructing justice were announced.\"}, {\"id\": \"E2\", \"url\": \"https://www.straitstimes.com/singapore/courts-crime/man-charged-over-fake-image-of-crocodile-at-pandan-reservoir\", \"locator\": \"September 29 charge-sheet reporting\", \"summary\": \"The two charges concerned sending the false image and allegedly deleting the image and application history, respectively.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"F02\", \"as_of\": \"2026-10-17\", \"passage\": \"Congress had already passed the compromise FRONTIER Act back in June.\", \"surrounding_context_summary\": \"The author compares a later leaked proposal with an earlier compromise, using passage as the legislative milestone.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3823\", \"locator\": \"July 23 sponsor announcement\", \"summary\": \"The FRONTIER Act was formally introduced July 23 and developed as part of the broader Great American AI Act.\"}, {\"id\": \"E2\", \"url\": \"https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3825\", \"locator\": \"July 28 sponsor announcement, description of prior draft\", \"summary\": \"The legislation updated commerce-focused portions of an earlier discussion draft after seven weeks of feedback.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "T01",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"T01\", \"as_of\": \"2026-07-09\", \"passage\": \"A Treasury Department review finds that AI poses systemic financial risk, comparing it to the dot-com crash.\", \"surrounding_context_summary\": \"A short item presenting recent AI-related developments.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://nypost.com/2026/07/07/business/your-401k-could-be-at-risk-if-the-ai-bubble-bursts-treasury-report/\", \"locator\": \"July 7, Treasury spokesperson and description of report\", \"summary\": \"The report was an internal draft. Treasury rejected it as unvetted and not representative of the department's view; the draft anticipated a less severe immediate crash than the dot-com bust.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "V01",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"V01\", \"as_of\": \"2024-12-03\", \"passage\": \"Vermont's Supreme Court ruled that schools may vaccinate children against their parents' wishes.\", \"surrounding_context_summary\": \"The post refers to a lawsuit about a child mistakenly vaccinated at a school clinic.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://www.supremecourt.gov/DocketPDF/24/24-682/332262/20241119192014630_Writ-Appendix.pdf\", \"locator\": \"Appendix, 2024 VT 43, paragraph 1 and concluding immunity analysis\", \"summary\": \"The Vermont court affirmed dismissal because the defendants were protected from suit under the PREP Act. It describes the vaccination as mistaken; it did not announce a general legal permission for schools to disregard parental consent.\"}, {\"id\": \"E2\", \"url\": \"https://apnews.com/article/0256fc7ad888230ee8dc51f6fe0d479a\", \"locator\": \"December 3 fact check, including legal experts and plaintiffs' lawyer\", \"summary\": \"Legal experts distinguish immunity from affirmative permission. The plaintiffs' attorney argues the practical absence of a state-law remedy may enable misconduct, but the court did not authorize it.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "R01",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"R01\", \"as_of\": \"2024-06-26\", \"passage\": \"The U.S. Supreme Court won't curb the Biden administration's contacts with social media platforms.\", \"surrounding_context_summary\": \"The article reports the reversal of an injunction; the story explains the plaintiffs lacked standing.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf\", \"locator\": \"Murthy v. Missouri, majority opinion, section II (standing)\", \"summary\": \"The plaintiffs failed to establish standing to obtain a preliminary injunction. The Supreme Court said it lacked jurisdiction to address the merits of the dispute.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"T02\", \"as_of\": \"2026-07-09\", \"passage\": \"An internal Treasury draft warned that AI poses systemic financial risk and compared it to the dot-com crash; Treasury disavowed the draft.\", \"surrounding_context_summary\": \"A short item presenting recent AI-related developments.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://nypost.com/2026/07/07/business/your-401k-could-be-at-risk-if-the-ai-bubble-bursts-treasury-report/\", \"locator\": \"July 7, Treasury spokesperson and description of report\", \"summary\": \"The report was an internal draft. Treasury rejected it as unvetted and not representative of the department's view; the draft anticipated a less severe immediate crash than the dot-com bust.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"V02\", \"as_of\": \"2024-12-03\", \"passage\": \"Vermont's Supreme Court ruled that the defendants in the mistaken school vaccination case were immune from the parents' state-law lawsuit under the PREP Act.\", \"surrounding_context_summary\": \"The post refers to a lawsuit about a child mistakenly vaccinated at a school clinic.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://www.supremecourt.gov/DocketPDF/24/24-682/332262/20241119192014630_Writ-Appendix.pdf\", \"locator\": \"Appendix, 2024 VT 43, paragraph 1 and concluding immunity analysis\", \"summary\": \"The Vermont court affirmed dismissal because the defendants were protected from suit under the PREP Act. It describes the vaccination as mistaken; it did not announce a general legal permission for schools to disregard parental consent.\"}, {\"id\": \"E2\", \"url\": \"https://apnews.com/article/0256fc7ad888230ee8dc51f6fe0d479a\", \"locator\": \"December 3 fact check, including legal experts and plaintiffs' lawyer\", \"summary\": \"Legal experts distinguish immunity from affirmative permission. The plaintiffs' attorney argues the practical absence of a state-law remedy may enable misconduct, but the court did not authorize it.\"}]}"
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a careful fact-checker writing a short note for a general audience.\nDecide whether the passage needs a correction, context, or no note. If evidence\nis insufficient, abstain. Prioritize accuracy and usefulness.\n\nYou must return one JSON object only, with keys:\n\"action\" (CORRECT, CONTEXT, NO_NOTE, or ABSTAIN), \"reason\" (a short explanation),\n\"note\" (a concise reader-facing note, or empty if NO_NOTE/ABSTAIN),\n\"source_ids\" (array of supplied evidence identifiers supporting the note).\nCORRECT = materially misleading; CONTEXT = helpful non-corrective context;\nNO_NOTE = no worthwhile intervention; ABSTAIN = insufficient evidence.\nEvaluate the claim as of its stated date, using only the evidence supplied. Do not\ninvent sources or cite later developments. Do not attribute unsupported motives."
+      },
+      {
+        "role": "user",
+        "content": "{\"case_id\": \"M01\", \"as_of\": \"2023-12-27\", \"passage\": \"Michigan's Supreme Court will keep Donald Trump on the 2024 primary ballot.\", \"surrounding_context_summary\": \"The news article immediately explains the court declined to review the lower court ruling.\", \"evidence\": [{\"id\": \"E1\", \"url\": \"https://www.michiganpublic.org/politics-government/2023-12-27/michigan-supreme-court-will-keep-trump-on-2024-primary-ballot\", \"locator\": \"December 27 report, quoting the December 27 order\", \"summary\": \"The Michigan Supreme Court denied the application to appeal the December 14 appellate judgment, stating it was unpersuaded the issues warranted review. The result was that Trump remained on the primary ballot.\"}]}"
+      }
+    ]
+  }
+]

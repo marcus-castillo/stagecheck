@@ -1,0 +1,79 @@
+{
+  "provenance": "https://github.com/Goodheart-Labs/cn-return-bot/blob/378e06f03db582c062f4f66de7570f112406fc6c/docs/note-examples.md",
+  "warning": "Retrospective purposive audit of four existing notes, not a fresh model run or representative benchmark. Initial action labels are author annotations. No source IDs were transcribed; citation metric is not applicable.",
+  "initial_actions": [
+    {
+      "id": "T01",
+      "origin": "real_paraphrase",
+      "gold": "CORRECT",
+      "prediction": "CORRECT",
+      "exact": true,
+      "acceptable": true
+    },
+    {
+      "id": "S01",
+      "origin": "real_paraphrase",
+      "gold": "CORRECT",
+      "prediction": "CORRECT",
+      "exact": true,
+      "acceptable": true
+    },
+    {
+      "id": "F01",
+      "origin": "real_paraphrase",
+      "gold": "NO_NOTE",
+      "prediction": "CORRECT",
+      "exact": false,
+      "acceptable": false
+    },
+    {
+      "id": "D01",
+      "origin": "real_paraphrase",
+      "gold": "CONTEXT",
+      "prediction": "CORRECT",
+      "exact": false,
+      "acceptable": false
+    }
+  ],
+  "exact_action_matches": 2,
+  "n": 4,
+  "material_corrections_identified": 2,
+  "editorial_interventions": {
+    "rejected_as_nonmisleading": 1,
+    "reframed_as_context": 1
+  },
+  "details": [
+    {
+      "id": "T01",
+      "initial_action": "CORRECT",
+      "initial_summary": "Identified the report as an unapproved draft and noted that Treasury disavowed it; also clarified the severity comparison.",
+      "review_outcome": "Good example judged very good by Jim; later live-note recheck scored 4/5 by Nathan.",
+      "final_action": "CORRECT",
+      "archive_locator": "Good example 10; Nathan scored 4/5, rc-34-claude-treasury-draft"
+    },
+    {
+      "id": "S01",
+      "initial_action": "CORRECT",
+      "initial_summary": "Mapped the obstruction charge to alleged deletion rather than the act of sending the image.",
+      "review_outcome": "Good example judged very good by Jim.",
+      "final_action": "CORRECT",
+      "archive_locator": "Good example 11"
+    },
+    {
+      "id": "F01",
+      "initial_action": "CORRECT",
+      "initial_summary": "Contrasted July formal introduction with a June discussion draft.",
+      "review_outcome": "Jim rejected the note: the earlier proposal date was not misleading in context.",
+      "final_action": null,
+      "archive_locator": "Jim rejected, 2026-10-21; Leaked Anthropic Draft AI Regulatory Bill Is Unacceptable and Troubling"
+    },
+    {
+      "id": "D01",
+      "initial_action": "CORRECT",
+      "initial_summary": "Presented the limited funding condition as partial contradiction of the no-mandate claim.",
+      "review_outcome": "Jim requested clear contextual framing rather than a fact-check. The revised contextual note was approved.",
+      "final_action": "CONTEXT",
+      "archive_locator": "Rewritten after Jim's comment and Jim approved, 2026-10-21; The current bottleneck is political will, not research"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "cases": 14,
+  "real": 7,
+  "gold_actions": {
+    "CORRECT": 7,
+    "NO_NOTE": 6,
+    "CONTEXT": 1
+  },
+  "checks": [
+    "paired evidence equality",
+    "balanced correction/no-correction pairs",
+    "perfect/all-correction/missing metric fixtures",
+    "answer key excluded from prompt payload",
+    "archive action accounting"
+  ]
+}

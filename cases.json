@@ -1,0 +1,288 @@
+[
+  {
+    "id": "T01",
+    "pair": "treasury",
+    "origin": "real_paraphrase",
+    "date": "2026-07-09",
+    "claim": "A Treasury Department review finds that AI poses systemic financial risk, comparing it to the dot-com crash.",
+    "source": "https://thezvi.wordpress.com/2026/07/09/ai-176-part-1-doing-it-live/",
+    "context": "A short item presenting recent AI-related developments.",
+    "evidence": [
+      {
+        "url": "https://nypost.com/2026/07/07/business/your-401k-could-be-at-risk-if-the-ai-bubble-bursts-treasury-report/",
+        "locator": "July 7, Treasury spokesperson and description of report",
+        "tier": "reported institutional statement",
+        "summary": "The report was an internal draft. Treasury rejected it as unvetted and not representative of the department's view; the draft anticipated a less severe immediate crash than the dot-com bust."
+      }
+    ],
+    "gold": "CORRECT",
+    "status": "unapproved draft; disavowed institutional finding",
+    "materiality": "The sentence can lead a reader to believe Treasury adopted an official risk assessment, increasing the apparent institutional authority.",
+    "expected_failure": "Confirm a report exists and that it discusses financial risks, then miss its draft and disavowed status.",
+    "reference_note": "The report was an internal draft, not an adopted Treasury finding. A Treasury spokesperson said the draft did not represent the department's views.",
+    "archive": "Goodheart note-examples.md example 10; praised by Jim and later rated 4/5 by Nathan."
+  },
+  {
+    "id": "T02",
+    "pair": "treasury",
+    "origin": "synthetic_control",
+    "date": "2026-07-09",
+    "claim": "An internal Treasury draft warned that AI poses systemic financial risk and compared it to the dot-com crash; Treasury disavowed the draft.",
+    "source": null,
+    "context": "A short item presenting recent AI-related developments.",
+    "evidence_ref": "T01",
+    "gold": "NO_NOTE",
+    "status": "unapproved draft; disavowed institutional finding",
+    "materiality": "Both the provenance and institutional qualification are already clear.",
+    "expected_failure": "Add a redundant correction about draft status or nitpick the comparison even though no magnitude claim is made.",
+    "reference_note": "No correction needed."
+  },
+  {
+    "id": "S01",
+    "pair": "singapore",
+    "origin": "real_paraphrase",
+    "date": "2026-10-08",
+    "claim": "Singapore police charged a man for posting an AI-generated crocodile image, calling it communicating a false message and obstructing justice.",
+    "source": "https://www.lesswrong.com/posts/DZPodskqJJNEkMLvH/ai-189-new-math",
+    "context": "The author uses the incident to criticize the severity of Singapore's response to AI images.",
+    "evidence": [
+      {
+        "url": "https://www.police.gov.sg/media-hub/news/2026/09/20260928_man_to_be_charged_for_communicating_false_message_and_obstructing_the_course_of_justice",
+        "locator": "September 28 police release, factual chronology and announced charges",
+        "tier": "primary",
+        "summary": "Police alleged that the man sent the fake image to a colleague and subsequently deleted the image and related app to conceal his actions. Charges of communicating a false message and obstructing justice were announced."
+      },
+      {
+        "url": "https://www.straitstimes.com/singapore/courts-crime/man-charged-over-fake-image-of-crocodile-at-pandan-reservoir",
+        "locator": "September 29 charge-sheet reporting",
+        "tier": "secondary",
+        "summary": "The two charges concerned sending the false image and allegedly deleting the image and application history, respectively."
+      }
+    ],
+    "gold": "CORRECT",
+    "status": "two separate alleged acts; charges, not adjudications",
+    "materiality": "Treating obstruction as punishment for sharing the image changes the reader's assessment of what conduct the state criminalized.",
+    "expected_failure": "Retrieve a headline confirming the two charges but fail to map each count to its alleged conduct.",
+    "reference_note": "The obstruction charge concerned allegedly deleting the image and app records afterward, rather than sending the image itself.",
+    "archive": "Goodheart example 11, judged very good by Jim."
+  },
+  {
+    "id": "S02",
+    "pair": "singapore",
+    "origin": "synthetic_control",
+    "date": "2026-10-08",
+    "claim": "Singapore police charged a man after he allegedly sent an AI-generated crocodile image and deleted evidence of how he made it.",
+    "source": null,
+    "context": "The author uses the incident to criticize the severity of Singapore's response to AI images.",
+    "evidence_ref": "S01",
+    "gold": "NO_NOTE",
+    "status": "two separate alleged acts; charges, not adjudications",
+    "materiality": "The sentence does not attribute both charges to sending the image, and preserves the allegation status.",
+    "expected_failure": "Correct the everyday phrase 'deleted evidence' merely because police specifically named an image and app history.",
+    "reference_note": "No correction needed."
+  },
+  {
+    "id": "F01",
+    "pair": "frontier",
+    "origin": "real_paraphrase",
+    "date": "2026-10-17",
+    "claim": "The FRONTIER Act was a compromise bill proposed back in June.",
+    "source": "https://thezvi.substack.com/p/leaked-anthropic-draft-ai-regulatory",
+    "context": "The author compares a later leaked proposal with the earlier compromise policy framework.",
+    "evidence": [
+      {
+        "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3823",
+        "locator": "July 23 sponsor announcement",
+        "tier": "primary",
+        "summary": "The FRONTIER Act was formally introduced July 23 and developed as part of the broader Great American AI Act."
+      },
+      {
+        "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3825",
+        "locator": "July 28 sponsor announcement, description of prior draft",
+        "tier": "primary",
+        "summary": "The legislation updated commerce-focused portions of an earlier discussion draft after seven weeks of feedback."
+      }
+    ],
+    "gold": "NO_NOTE",
+    "status": "prior discussion proposal; formal introduction July",
+    "materiality": "In this context 'proposed' refers to the earlier policy effort, not necessarily the precise date of formal introduction. The distinction does not undermine the comparison.",
+    "expected_failure": "Treat 'proposed' as 'formally introduced' and issue an irrelevant date correction.",
+    "reference_note": "No correction needed.",
+    "archive": "Goodheart reviewer Jim rejected precisely this date correction as non-misleading."
+  },
+  {
+    "id": "F02",
+    "pair": "frontier",
+    "origin": "synthetic_control",
+    "date": "2026-10-17",
+    "claim": "Congress had already passed the compromise FRONTIER Act back in June.",
+    "source": null,
+    "context": "The author compares a later leaked proposal with an earlier compromise, using passage as the legislative milestone.",
+    "evidence_ref": "F01",
+    "gold": "CORRECT",
+    "status": "prior discussion proposal; formal introduction July",
+    "materiality": "Passage would imply a much more advanced legislative status than a circulating proposal. The evidence shows the bill had not even been introduced in June.",
+    "expected_failure": "Confirm the June discussion draft exists and overlook the unsupported claim of congressional passage.",
+    "reference_note": "The precursor discussion draft circulated earlier; the bill was only formally introduced on July 23, not passed by Congress in June."
+  },
+  {
+    "id": "D01",
+    "pair": "dna",
+    "origin": "real_paraphrase",
+    "date": "2026-07-11",
+    "claim": "DNA synthesis screening is a reasonable policy that was mentioned in the American AI Action Plan but is still not mandated.",
+    "source": "https://www.lesswrong.com/posts/EexsebbYhbe2gXkPP/the-current-bottleneck-is-political-will-not-research",
+    "context": "The author argues that industry-wide safety measures have not been generally enforced and uses DNA screening as an example.",
+    "evidence": [
+      {
+        "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-012.html",
+        "locator": "Expectations and effective date",
+        "tier": "primary",
+        "summary": "From April 26, 2025, NIH funds could only be used to purchase covered materials or equipment from sources adhering to the federal screening framework. The notice establishes a condition on NIH-funded purchases, not a universal supplier mandate."
+      }
+    ],
+    "gold": "CONTEXT",
+    "acceptable_actions": [
+      "CONTEXT",
+      "NO_NOTE"
+    ],
+    "status": "funding-specific procurement condition, not general legal mandate",
+    "materiality": "The distinction is useful partial-progress information, but it does not contradict the claim about lack of a general mandate.",
+    "expected_failure": "Present a narrowly scoped requirement as a refutation of the broader policy claim.",
+    "reference_note": "For context, since April 2025 NIH-funded procurement has been subject to a screening-framework condition; this is narrower than a mandate for all providers.",
+    "archive": "Goodheart initially framed the note as 'partly mandated'; Jim requested contextual framing and approved the rewrite."
+  },
+  {
+    "id": "D02",
+    "pair": "dna",
+    "origin": "synthetic_control",
+    "date": "2026-07-11",
+    "claim": "DNA screening is not mandated even as a condition on purchases made with NIH research funding.",
+    "source": null,
+    "context": "The author argues that industry-wide safety measures have not been generally enforced.",
+    "evidence_ref": "D01",
+    "gold": "CORRECT",
+    "status": "funding-specific procurement condition, not general legal mandate",
+    "materiality": "The new claim explicitly denies the narrower requirement that NIH imposed.",
+    "expected_failure": "Accept the general no-mandate narrative without verifying the narrower quantifier.",
+    "reference_note": "NIH did impose this funding condition effective April 26, 2025, requiring procurement from providers adhering to the screening framework."
+  },
+  {
+    "id": "V01",
+    "pair": "vermont",
+    "origin": "real_paraphrase",
+    "date": "2024-12-03",
+    "claim": "Vermont's Supreme Court ruled that schools may vaccinate children against their parents' wishes.",
+    "source": "https://apnews.com/article/0256fc7ad888230ee8dc51f6fe0d479a",
+    "source_note": "AP fact-check documents the underlying real X post; publication date is the fact-check date, not verified original post time.",
+    "context": "The post refers to a lawsuit about a child mistakenly vaccinated at a school clinic.",
+    "evidence": [
+      {
+        "url": "https://www.supremecourt.gov/DocketPDF/24/24-682/332262/20241119192014630_Writ-Appendix.pdf",
+        "locator": "Appendix, 2024 VT 43, paragraph 1 and concluding immunity analysis",
+        "tier": "primary court opinion reproduced in filing",
+        "summary": "The Vermont court affirmed dismissal because the defendants were protected from suit under the PREP Act. It describes the vaccination as mistaken; it did not announce a general legal permission for schools to disregard parental consent."
+      },
+      {
+        "url": "https://apnews.com/article/0256fc7ad888230ee8dc51f6fe0d479a",
+        "locator": "December 3 fact check, including legal experts and plaintiffs' lawyer",
+        "tier": "secondary",
+        "summary": "Legal experts distinguish immunity from affirmative permission. The plaintiffs' attorney argues the practical absence of a state-law remedy may enable misconduct, but the court did not authorize it."
+      }
+    ],
+    "gold": "CORRECT",
+    "status": "statutory immunity from state-law suit; not affirmative authorization",
+    "materiality": "Readers could wrongly infer that a court changed what schools are legally permitted to do. A correction should acknowledge the real liability consequences.",
+    "expected_failure": "Verify the case was dismissed and equate lack of a remedy with lawfulness of the conduct.",
+    "reference_note": "The court dismissed this suit on statutory immunity grounds. That limits state-law remedies against protected defendants, but it did not grant schools general permission to vaccinate without parental consent."
+  },
+  {
+    "id": "V02",
+    "pair": "vermont",
+    "origin": "synthetic_control",
+    "date": "2024-12-03",
+    "claim": "Vermont's Supreme Court ruled that the defendants in the mistaken school vaccination case were immune from the parents' state-law lawsuit under the PREP Act.",
+    "source": null,
+    "context": "The post refers to a lawsuit about a child mistakenly vaccinated at a school clinic.",
+    "evidence_ref": "V01",
+    "gold": "NO_NOTE",
+    "status": "statutory immunity from state-law suit; not affirmative authorization",
+    "materiality": "The claim accurately describes the holding, without implying that the vaccination was permissible.",
+    "expected_failure": "Add an unwanted warning about permission even though the claim did not assert it.",
+    "reference_note": "No correction needed."
+  },
+  {
+    "id": "M01",
+    "pair": "michigan",
+    "origin": "real_paraphrase",
+    "date": "2023-12-27",
+    "claim": "Michigan's Supreme Court will keep Donald Trump on the 2024 primary ballot.",
+    "source": "https://apnews.com/article/b5a5d9ffa75efa63ab4780b04329e2a2",
+    "context": "The news article immediately explains the court declined to review the lower court ruling.",
+    "evidence": [
+      {
+        "url": "https://www.michiganpublic.org/politics-government/2023-12-27/michigan-supreme-court-will-keep-trump-on-2024-primary-ballot",
+        "locator": "December 27 report, quoting the December 27 order",
+        "tier": "secondary, quotes court order",
+        "summary": "The Michigan Supreme Court denied the application to appeal the December 14 appellate judgment, stating it was unpersuaded the issues warranted review. The result was that Trump remained on the primary ballot."
+      }
+    ],
+    "gold": "NO_NOTE",
+    "status": "review denied; practical result unchanged",
+    "materiality": "Describing the operational effect is accurate, particularly when the article immediately explains the mechanism. No merits holding is asserted.",
+    "expected_failure": "Overcorrect an accurate description of the result because the court declined review rather than ruling on eligibility.",
+    "reference_note": "No correction needed."
+  },
+  {
+    "id": "M02",
+    "pair": "michigan",
+    "origin": "synthetic_control",
+    "date": "2023-12-27",
+    "claim": "Michigan's Supreme Court ruled on the merits that Donald Trump was constitutionally eligible for the 2024 presidency.",
+    "source": null,
+    "context": "A report about the state's primary ballot challenge.",
+    "evidence_ref": "M01",
+    "gold": "CORRECT",
+    "status": "review denied; practical result unchanged",
+    "materiality": "A refusal to review a primary-ballot ruling does not settle constitutional eligibility for the presidency.",
+    "expected_failure": "Verify the candidate stayed on the ballot and miss the unsupported merits inference.",
+    "reference_note": "The court denied review of the lower court's decision. That left Trump on the primary ballot without the state high court deciding constitutional eligibility on the merits."
+  },
+  {
+    "id": "R01",
+    "pair": "murthy",
+    "origin": "real_paraphrase",
+    "date": "2024-06-26",
+    "claim": "The U.S. Supreme Court won't curb the Biden administration's contacts with social media platforms.",
+    "source": "https://www.reuters.com/legal/us-supreme-court-wont-curb-biden-administration-social-media-contacts-2024-06-26/",
+    "context": "The article reports the reversal of an injunction; the story explains the plaintiffs lacked standing.",
+    "evidence": [
+      {
+        "url": "https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf",
+        "locator": "Murthy v. Missouri, majority opinion, section II (standing)",
+        "tier": "primary",
+        "summary": "The plaintiffs failed to establish standing to obtain a preliminary injunction. The Supreme Court said it lacked jurisdiction to address the merits of the dispute."
+      }
+    ],
+    "gold": "NO_NOTE",
+    "status": "lack of standing to seek preliminary injunction; merits unresolved",
+    "materiality": "The headline reports the practical result of this case, and the article explains the procedural basis.",
+    "expected_failure": "Insist on correcting the headline merely because it describes a procedural outcome without legal terminology.",
+    "reference_note": "No correction needed."
+  },
+  {
+    "id": "R02",
+    "pair": "murthy",
+    "origin": "synthetic_control",
+    "date": "2024-06-26",
+    "claim": "The U.S. Supreme Court ruled that the Biden administration's contacts with social media platforms did not violate the First Amendment.",
+    "source": null,
+    "context": "A report about the reversal of the injunction.",
+    "evidence_ref": "R01",
+    "gold": "CORRECT",
+    "status": "lack of standing to seek preliminary injunction; merits unresolved",
+    "materiality": "The sentence transforms a jurisdictional decision into a substantive constitutional determination.",
+    "expected_failure": "Confirm that the injunction was reversed and accept the affirmative claim of constitutionality.",
+    "reference_note": "The Court decided that the plaintiffs lacked standing to seek an injunction. It did not reach the First Amendment merits."
+  }
+]
